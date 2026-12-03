@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "Your Future. Your Path. Your AI Guide. An intelligent personal career companion that guides students from discovering interests to becoming job-ready.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
